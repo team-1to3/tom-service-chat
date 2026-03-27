@@ -7,9 +7,7 @@ from app.models import Conversation
 from app.services.aegra_client import AegraClient
 
 
-BOOTSTRAP_PROMPT = (
-    "상담을 시작해줘. 먼저 간단히 인사하고 학생의 학년과 관심 분야를 물어봐."
-)
+BOOTSTRAP_PROMPT = ""
 
 
 class ChatService:
